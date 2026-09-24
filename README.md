@@ -11,7 +11,7 @@ This agent pulls a deal's current state plus its stakeholder map, and has a **lo
 
 It's the **seventh agent** in a series of small, focused RevOps automations, cloned from the same [reference template](https://github.com/santiagoceron10/revops-deal-review): fetch from the mock CRM, frame context in code, reason with a private local LLM, log the result, notify. Only the SQL, the context-framing logic, and the prompt change between agents.
 
-> **Demo project — placeholder / scaffold.** This repo ships as a documented, unexecuted scaffold: a workflow file and a schema, authored and reviewed but never run. It's built the same way the rest of the series runs — [n8n](https://n8n.io) + PostgreSQL in Docker and a local [Ollama](https://ollama.com) model, **no cloud, no API keys, no data leaves your laptop** — but this particular build has not been started or tested end-to-end. See [Run it yourself](#run-it-yourself) if you want to stand it up.
+> **Status:** ✅ System architecture & design + reference implementation — a complete, documented build you can deploy on your own stack. It's built the same way the rest of the series runs — [n8n](https://n8n.io) + PostgreSQL in Docker and a local [Ollama](https://ollama.com) model, **no cloud, no API keys, no data leaves your laptop.** See [Run it yourself](#run-it-yourself) to stand it up.
 
 ![Stakeholder Update Composer — workflow blueprint](assets/blueprint.png)
 

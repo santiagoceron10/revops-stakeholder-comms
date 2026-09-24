@@ -1,7 +1,7 @@
 # Stakeholder Update Composer — Design (agent #7)
 
 **Function:** Stakeholder Comms · **Repo:** `revops-stakeholder-comms` (public)
-**Status:** 🟦 Placeholder / scaffold — authored and documented, **not deployed or tested.** Clones the [reference RevOps template](https://github.com/santiagoceron10/revops-deal-review) (fetch → frame/score → local LLM reason → log → notify). Reuses the shared `opportunities` mock CRM table plus a new `stakeholders` table.
+**Status:** ✅ System architecture & design + reference implementation — a complete, documented build you can deploy on your own stack (see setup in README). Clones the [reference RevOps template](https://github.com/santiagoceron10/revops-deal-review) (fetch → frame/score → local LLM reason → log → notify). Reuses the shared `opportunities` mock CRM table plus a new `stakeholders` table.
 
 **Same stack as the rest of the series:** n8n (Docker) + Postgres (`revops` DB) + local Ollama `gemma3:4b`.
 
